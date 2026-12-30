@@ -6,13 +6,13 @@
 # Serdar Dalgıç <serdar@pardus.org.tr>, 2010.
 # obsoleteman <tulliana@gmail.com>, 2008-2009.
 # Volkan Gezer <volkangezer@gmail.com>, 2013, 2015.
-# SPDX-FileCopyrightText: 2022, 2023, 2024, 2026 Emir SARI <emir_sari@icloud.com>
+# SPDX-FileCopyrightText: 2022-2024, 2026 Emir SARI <emir_sari@icloud.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kdegames-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:49+0000\n"
-"PO-Revision-Date: 2026-05-02 18:52+0300\n"
+"PO-Revision-Date: 2026-12-30 00:17+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -20,12 +20,12 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 25.12.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Serdar Dalgıç"
+msgstr "Serdar DALGIÇ"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
@@ -459,7 +459,7 @@ msgid ""
 "It has 3 balls <b>hidden</b> inside it and 24 laser probes around it.<br /"
 "><br />The goal is to <b>find the positions of the balls.</b>"
 msgstr ""
-"Bu öğretici oyun, basit örneklerle size K Kara Kutu’yu nasıl "
+"Bu öğretici oyun, basit örneklerle size K BlackBox’ı nasıl "
 "oynayabileceğinizi öğretmektedir. <br /><br /> 6 satır ve 6 sütundan oluşan "
 "bir kare bir kara kutu ile oynamaktayız. Kutunun içinde 3 top, çevresinde de "
 "24 lazer sondası bulunmaktadır.<br /><br />Hedef, <b>topların doğru "
@@ -507,7 +507,7 @@ msgid ""
 "><br />As the game progresses, each pair of entry/exit points is marked with "
 "a different number."
 msgstr ""
-"Eğer bir lazer ışını kara kutunun içinde hiç bir topla etkileşime girmezse, "
+"Eğer bir lazer ışını kara kutunun içinde hiçbir topla etkileşime girmezse, "
 "girdiği noktanın tam ters yönünden dışarı çıkar. <br /><br />Örnek: Farz "
 "edelim ki görüldüğü gibi kutunun içinde 3 tane topumuz olsun. “1” numaralı "
 "lazer ışınından etkilenmeyecektir hiçbiri.<br /><br />Oyun ilerledikçe, her "
@@ -516,12 +516,12 @@ msgstr ""
 #: kbbtutorial.cpp:161
 #, kde-format
 msgid "Now shoot the marked laser to discover the first kind of interaction."
-msgstr "Şimdi ilk çeşit etkileşimi keşfetmek için işaretli lazeri ateş edin."
+msgstr "Şimdi ilk çeşit etkileşimi keşfetmek için işaretli lazeri ateşleyin."
 
 #: kbbtutorial.cpp:169
 #, kde-format
 msgid "Hit"
-msgstr "Vur"
+msgstr "Vuruş"
 
 #: kbbtutorial.cpp:169
 #, kde-format
@@ -531,20 +531,20 @@ msgid ""
 "might have hit a ball at the position shown, but the exact position of the "
 "hit is not certain: There are many other possibilities."
 msgstr ""
-"Topa doğru direk bir çarpışma “<b>vuruş</b>” olarak adlandırılmaktadır. "
-"Herhangi bir topa çarpan ışın kara kutu’dan dışarı <b>çıkmaz</b>.<br /><br /"
-"> Örnek: Işın şekilde görüldüğü gibi topa vurabilir; ancak tam olarak "
-"nereden vurduğu kesin değildir: Birçok olasılık olabilir."
+"Topa doğrudan çarpma “<b>vuruş</b>” olarak adlandırılmaktadır. Herhangi bir "
+"topa çarpan ışın kara kutudan dışarı <b>çıkmaz</b>.<br /><br /> Örnek: Işın "
+"şekilde görüldüğü gibi topa vurabilir; ancak tam olarak nereden vurduğu "
+"kesin değildir: Birçok olasılık olabilir."
 
 #: kbbtutorial.cpp:169
 #, kde-format
 msgid "Shoot the marked laser to discover the second kind of interaction."
-msgstr "İkinci çeşit etkileşimi keşfetmek için işaretli lazeri ateş edin."
+msgstr "İkinci çeşit etkileşimi keşfetmek için işaretli lazeri ateşleyin."
 
 #: kbbtutorial.cpp:175
 #, kde-format
 msgid "Simple deflection"
-msgstr "Basit yön sapma"
+msgstr "Basit sapma"
 
 #: kbbtutorial.cpp:175
 #, kde-format
@@ -572,7 +572,7 @@ msgstr ""
 #: kbbtutorial.cpp:182
 #, kde-format
 msgid "Several deflections"
-msgstr "Bir takım sapmalar"
+msgstr "Birkaç sapma"
 
 #: kbbtutorial.cpp:182
 #, kde-format
@@ -588,7 +588,7 @@ msgstr ""
 #: kbbtutorial.cpp:182
 #, kde-format
 msgid "Shoot the marked laser to discover another kind of result."
-msgstr "Başka bir çeşit sonucu keşfetmek için işaretli lazeri ateş edin."
+msgstr "Başka bir çeşit sonucu keşfetmek için işaretli lazeri ateşleyin."
 
 #: kbbtutorial.cpp:190
 #, kde-format
@@ -664,7 +664,7 @@ msgstr "“Sonraki”ye tıklayın."
 #: kbbtutorial.cpp:213
 #, kde-format
 msgid "Marking balls"
-msgstr "İşaretleyici toplar"
+msgstr "Topları İmleme"
 
 #: kbbtutorial.cpp:213
 #, kde-format
@@ -696,11 +696,11 @@ msgid ""
 "positions of the 3 balls with certainty. Of course, you can use some more "
 "shots if needed."
 msgstr ""
-"<b>Tebrikler!</b> Artık K Kara Kutu’nun <b>bütün kurallarını</b> "
-"biliyorsunuz.<br /><br /><b>Oynamaya başlayabilirsiniz.</b> Bu öğretici "
-"oyunu kendi başınıza bitirmeye çalışın!<br /><br /> İpucu: 3 topun da "
-"yerlerini doğru bir şekilde bulmak için yeterli miktarda ışın gönderdik. "
-"Tabii ki, gereksinim duyuyorsanız daha fazla ışın da gönderebilirsiniz."
+"<b>Tebrikler!</b> Artık KBlackBox’ın <b>bütün kurallarını</b> biliyorsunuz."
+"<br /><br /><b>Oynamaya başlayabilirsiniz.</b> Bu öğretici oyunu kendi "
+"başınıza bitirmeye çalışın!<br /><br /> İpucu: 3 topun da yerlerini doğru "
+"bir şekilde bulmak için yeterli miktarda ışın gönderdik. Tabii ki, "
+"gereksinim duyuyorsanız daha fazla ışın da gönderebilirsiniz."
 
 #: kbbtutorial.cpp:220
 #, kde-format
@@ -740,7 +740,7 @@ msgstr "Özel zorluk düzeyi için oyundaki satır sayısı"
 #: main.cpp:45
 #, kde-format
 msgid "KBlackBox"
-msgstr "K Kara Kutu"
+msgstr "KBlackBox"
 
 #: main.cpp:47
 #, kde-format
